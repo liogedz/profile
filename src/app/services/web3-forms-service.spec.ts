@@ -1,12 +1,12 @@
 import { TestBed } from '@angular/core/testing';
-import { PdfService } from './pdf-service';
+import { Web3FormsService } from './web3-forms-service';
 
-describe('PdfService', () => {
-  let service: PdfService;
+describe('Web3FormsService', () => {
+  let service: Web3FormsService;
 
   beforeEach(() => {
     TestBed.configureTestingModule({});
-    service = TestBed.inject(PdfService);
+    service = TestBed.inject(Web3FormsService);
   });
 
   it('should be created', () => {

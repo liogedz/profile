@@ -57,3 +57,16 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+
+Information on hCaptcha install on `Angular`:
+```bash
+npm install --save ng-hcaptcha
+```
+confirm scripts:
+```bash
+npm install-scripts approve @parcel/watcher@2.6.0
+npm install-scripts approve esbuild@0.28.2
+npm install-scripts approve lmdb@3.5.9
+npm install-scripts approve msgpackr-extract@3.0.7
+```
