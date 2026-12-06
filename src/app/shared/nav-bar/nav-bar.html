@@ -1,13 +1,15 @@
 <header class="lg:sticky lg:top-0 bg-white dark:bg-gray-900 dark:text-white">
   <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
     <nav class="flex items-center justify-between py-3">
-      <span class="text-xl font-bold">Brand</span>
-      <ul class="flex space-x-4 text-sm">
+      <span class="text-xl font-bold">Aleksei Gedz</span>
+      <ul class="flex space-x-4 gap-5 text-sm">
         <li><a href="" class="hover:underline">Home</a></li>
         @if(isCvPage){
         <li><a href="/gallery/new_CV.pdf" class="hover:underline" download="CV.pdf">Download CV</a></li>
         }
+        @if(!isContactPage){
         <li><a href="/contact" class="hover:underline">Contact</a></li>
+        }
       </ul>
     </nav>
   </div>

@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { Router } from '@angular/router';
 
 @Component({
@@ -8,9 +8,11 @@ import { Router } from '@angular/router';
   templateUrl: './nav-bar.html',
 })
 export class NavBar {
-  constructor(private router: Router) {}
-
+  router: Router = inject(Router);
   get isCvPage(): boolean {
-    return this.router.url==='/cv';
+    return this.router.url === '/cv';
+  }
+  get isContactPage():boolean{
+    return this.router.url === '/contact';
   }
 }
