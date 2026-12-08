@@ -25,7 +25,7 @@
               <label class="block mb-2 text-sm font-medium text-white" for="email">Your
                 email</label>
               <input [formField]="contactForm.email"
-                     class="w-full bg-gray-900 text-white placeholder-secondary-100 border border-white/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-secondary-50 transition"
+                     class="w-full bg-gray-900 text-white placeholder-primary-300 border border-white/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-primary-200 transition"
                      id="email"
                      placeholder="name@yourname.com"
                      type="email">
@@ -41,7 +41,7 @@
               <label class="block mb-2 text-sm font-medium text-white"
                      for="subject">Subject</label>
               <input [formField]="contactForm.subject"
-                     class="w-full bg-gray-900 text-white placeholder-secondary-100 border border-white/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-secondary-50 transition"
+                     class="w-full bg-gray-900 text-white placeholder-primary-300 border border-white/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-primary-200 transition"
                      id="subject"
                      placeholder="Let us know how we can help you"
                      type="text">
@@ -57,7 +57,7 @@
               <label class="block mb-2 text-sm font-medium text-white" for="message">Your
                 message</label>
               <textarea [formField]="contactForm.message"
-                        class="w-full bg-gray-900 text-white placeholder-secondary-100 border border-white/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-secondary-50 transition"
+                        class="w-full bg-gray-900 text-white placeholder-primary-300 border border-white/10 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-primary-200 transition"
                         id="message"
                         placeholder="Leave a comment..."
                         rows="6"></textarea>
@@ -70,7 +70,7 @@
               }
             </div>
             <button [disabled]="status() === 'sending'|| isFormDisabled()"
-                    class="py-3 px-5 text-sm font-medium text-center text-white rounded-lg bg-secondary-100 sm:w-fit hover:bg-secondary-50 focus:ring-4 focus:outline-none focus:border-secondary-50 disabled:opacity-50 disabled:cursor-not-allowed"
+                    class="py-3 px-5 text-sm font-medium text-center text-white rounded-lg bg-primary-300 sm:w-fit hover:bg-primary-200 focus:ring-4 focus:outline-none focus:border-primary-200 disabled:opacity-50 disabled:cursor-not-allowed"
                     type="submit">
               @if (status() === 'sending') {
                 <span class="flex items-center gap-2">

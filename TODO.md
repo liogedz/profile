@@ -17,7 +17,7 @@ I'm currently looking for an opportunity to join a development team, contribute 
 
 2. My journey — the human part
 
-## A curiosity-driven path into software development
+### A curiosity-driven path into software development
 
 Looking back, I've been trying to understand what drew me to computer science and why I feel so connected to it.
 
@@ -53,7 +53,7 @@ That's probably exactly what keeps me going.
 
 3. Tech Stack / foundation
 
-## From learning to building
+### From learning to building
 
 The learning curriculum at kood/Jõhvi was divided into three main parts: Go, JavaScript and Java Full Stack. Each started with an introductory month, during which we worked through projects of gradually increasing complexity. Go and JavaScript were common to everyone, while Java Full Stack was a specialization I chose.
 
@@ -114,9 +114,8 @@ I'm ready for the next chapter.
 
 4. Projects
 
-Developed a comprehensive REST API with an Angular frontend, implementing
-authentication and authorization, Google and GitHub OAuth2 integration, two-factor
-authentication and H2 database persistence. User seeding with "javafaker". Pagination and sorting for Users administration and API rate limit for security purpose. Dark / light / System automated theme management.
+## Developed a comprehensive REST API
+Angular frontend, implementing authentication and authorization, Google and GitHub OAuth2 integration, two-factor authentication and H2 database persistence. User seeding with "javafaker". Pagination and sorting for Users administration and API rate limit for security purpose. Dark / light / System automated theme management.
 GitHub: github.com/liogedz/spring-rest-api
 
 ## Let's Travel – Full-stack and DevOps specialization project
