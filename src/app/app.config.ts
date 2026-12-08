@@ -2,7 +2,7 @@ import { ApplicationConfig, importProvidersFrom, provideBrowserGlobalErrorListen
 import { provideRouter } from '@angular/router';
 import { routes } from './app.routes';
 import { NgHcaptchaModule } from 'ng-hcaptcha';
-import { environment } from './shared/environment';
+import { environment } from '../shared/environment';
 
 export const appConfig: ApplicationConfig = {
   providers: [

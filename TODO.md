@@ -1,9 +1,19 @@
 # ABOUT content
-1. About Me / Introduction
-## Junior Java Full-Stack Developer
-### Building applications with Java, Spring Boot and Angular.
-I'm a software developer with a background in Java full-stack development, focused on building practical applications and continuously expanding my technical skills.
-Currently looking for an opportunity to contribute to a development team, grow professionally and turn technical knowledge into real-world solutions.
+1. Foreword
+
+### My dear visitor,
+
+If you've made it this far, I hope it means you've become curious about my journey.
+
+I created this website to give you a better understanding of who I am, what brought me into software development and where I'm heading. It's a little more personal than a traditional CV, so feel free to explore!
+
+Thank you for your time and interest. I genuinely appreciate it.
+
+---
+
+I'm a **Junior Java Full-Stack Developer** with a background in Java full-stack development, focused on building practical applications and continuously expanding my technical skills.
+
+I'm currently looking for an opportunity to join a development team, contribute to real-world projects, learn from experienced colleagues and continue growing as a software developer.
 
 2. My journey — the human part
 
@@ -75,7 +85,7 @@ Beyond Java itself, I gained experience with Spring Boot, Angular, databases, au
 
 **Technologies and tools:**
 
-- **Backend:** Java, Spring Boot
+- **Backend:** Java, Spring Boot, Maven
 - **Frontend:** Angular, TypeScript
 - **CI/CD and DevOps:** Jenkins, Ansible, SonarQube, Nexus, HashiCorp Vault
 - **Search:** Elasticsearch
@@ -102,14 +112,44 @@ The current job market is challenging, and I'm open to opportunities where I can
 
 I'm ready for the next chapter.
 
-
 4. Projects
- - What problem does it solve? 
- - What was your responsibility? 
- - Architecture and technologies. 
- - A few screenshots. 
- - Technical decisions and challenges. 
- - GitHub link, where available. 
- - Live demonstration, where possible.
+
+Developed a comprehensive REST API with an Angular frontend, implementing
+authentication and authorization, Google and GitHub OAuth2 integration, two-factor
+authentication and H2 database persistence. User seeding with "javafaker". Pagination and sorting for Users administration and API rate limit for security purpose. Dark / light / System automated theme management.
+GitHub: github.com/liogedz/spring-rest-api
+
+## Let's Travel – Full-stack and DevOps specialization project
+Java, Spring Boot, Maven, Angular, Jenkins, SonarQube, Ansible, HashiCorp Vault, Elasticsearch, Neo4j,
+Postgres.
+Final specialization project originally designed for a team of 4–6 developers.
+Collaborated in a two-person team, taking primary responsibility for implementation and
+technical development.
+Worked with full-stack application development and an automated CI/CD pipeline,
+including infrastructure automation, code quality analysis and secrets management.
+(video demo GoogleDrive link)
+
+## Benefit Calculator – kood/Jõhvi technical challenge
+Java, Spring Boot, Angular, H2
+Developed a full-stack future parent's benefit calculation application as a technical challenge at kood/Jõhvi jobfair, including backend and frontend functionality and automated tests.
+GitHub: github.com/liogedz/benefit_calculator
+
+## Angular Website – Personal project
+(most likely will be deleted/replaced with current live site development. If most features will be utilized here)
+Angular, TypeScript, Tailwind CSS, Signal Forms
+Developed a responsive frontend application using modern Angular features, signal-based
+state management and reusable components. Integrated an external contact form service.
+GitHub: github.com/liogedz/draft_angular_website
+
+## AssemblyAI Client – API integration
+Java, REST API
+Developed a lightweight Java client integrating with an external speech-to-text API.
+GitHub: github.com/liogedz/voice_to_text
+
+### Academic Project Portfolio
+Some academic projects are maintained in private repositories in accordance with
+kood/Jõhvi school policy. Access can be provided to recruiters upon request for evaluation.
+
+
 5. Certificates
 

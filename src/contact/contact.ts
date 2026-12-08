@@ -1,12 +1,12 @@
 import { Component, computed, signal } from '@angular/core';
-import { NavBar } from '../../shared/nav-bar/nav-bar';
+import { NavBar } from '../shared/nav-bar/nav-bar';
 import { email, form, FormField, FormRoot, required } from '@angular/forms/signals';
-import { ContactData } from '../../shared/contact-data';
+import { ContactData } from '../shared/contact-data';
 import { firstValueFrom } from 'rxjs';
-import { Web3FormsService } from '../../services/web3-forms-service';
+import { Web3FormsService } from './web3-forms-service';
 import { NgHcaptchaModule } from 'ng-hcaptcha';
-import { ContactError } from '../../shared/contact-error/contact-error';
-import { ContactSuccess } from '../../shared/contact-success/contact-success';
+import { ContactError } from './contact-error/contact-error';
+import { ContactSuccess } from './contact-success/contact-success';
 
 @Component({
   imports: [NavBar, FormField, FormRoot, NgHcaptchaModule, ContactError, ContactSuccess],
