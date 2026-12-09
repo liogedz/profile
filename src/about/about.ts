@@ -7,9 +7,10 @@ import {
   AccordionContent,
 } from '@angular/aria/accordion';
 import {sections} from '../shared/sections';
+import { Carousel } from '../shared/carousel/carousel';
 
 @Component({
-  imports: [NavBar, AccordionGroup, AccordionTrigger, AccordionPanel, AccordionContent],
+  imports: [NavBar, AccordionGroup, AccordionTrigger, AccordionPanel, AccordionContent, Carousel],
   selector: 'app-about',
   styleUrl: './about.css',
   templateUrl: './about.html',

@@ -65,7 +65,7 @@ Go was my introduction to the world of modern programming. I immediately liked i
 
 I just fell in love with Go!
 
-**Technologies:** Go, HTML, CSS, SQL, Docker.
+
 
 ### JavaScript — learning to see things differently
 

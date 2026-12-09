@@ -1,4 +1,4 @@
-import { Component, computed, signal } from '@angular/core';
+import { Component, computed, inject, signal } from '@angular/core';
 import { NavBar } from '../shared/nav-bar/nav-bar';
 import { email, form, FormField, FormRoot, required } from '@angular/forms/signals';
 import { ContactData } from '../shared/contact-data';
@@ -62,7 +62,7 @@ export class Contact {
   isCaptchaMissing = computed(() => !this.captchaToken());
   isFormDisabled = computed(() => this.hasFormErrors() || this.isCaptchaMissing());
 
-  constructor(private web3FormService: Web3FormsService) {}
+  web3FormService: Web3FormsService = inject(Web3FormsService);
 
   onVerify(token: string) {
     this.captchaToken.set(token);

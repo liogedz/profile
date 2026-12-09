@@ -1,0 +1,10 @@
+<app-nav-bar />
+@if (certificate(); as cert) {
+    <iframe
+      [src]='pdfUrl()'
+      class='w-full h-[80vh]'
+      [title]='cert.title'
+    ></iframe>
+} @else {
+  <p>Certificate not found.</p>
+}
