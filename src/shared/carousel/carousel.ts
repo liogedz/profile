@@ -28,7 +28,7 @@ export class Carousel implements AfterViewInit {
   slideWidth = signal(300);
 
   translateX = computed(() => {
-    return -this.currentIndex() * this.slideWidth() + this.dragOffset();
+    return this.currentIndex() * this.slideWidth() + this.dragOffset();
   });
 
   slideIndexes = computed(() => Array.from({ length: this.slideCount() }, (_, i) => i));

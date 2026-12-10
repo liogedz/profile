@@ -1,8 +1,42 @@
-# Profile
+# Profile Project
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+A frontend-only personal profile website built with Angular, focusing on responsive design, reusable components, and modern Angular features.
 
-## Development server
+## Features
+
+- Angular components built with **Signals**.
+- Fully **responsive design**.
+- Contact form implemented using **Angular Signal Forms** and [Web3Forms](https://web3forms.com/) for email delivery.
+- **hCaptcha** integration to help prevent automated form submissions.
+- Pages:
+    - `Home`
+    - `About`
+    - `CV`
+    - `Certificates`
+    - `Contact`
+- About page presenting personal and technical information through expandable **Accordion** sections.
+- Reusable **Carousel component** for displaying content and visual elements.
+- Certificate gallery displaying certificate cards. Selecting a certificate uses Angular's dynamic component loading (`loadComponent`) to lazy-load the `CertView` component, which displays the full PDF certificate.
+- Reusable **NavBar component** providing consistent navigation across the application.
+- Designed with **reusability, maintainability, and extensibility** in mind.
+
+## Environment
+
+The contact form requires a Web3Forms access key.
+
+Set your `web3FormKey` in:
+
+```text
+src/shared/environment.ts
+```
+
+The Web3Forms access key is designed for frontend use and can therefore be publicly exposed.
+
+## Angular
+
+This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version **22.3.0**.
+
+## Development Server
 
 To start a local development server, run:
 
@@ -10,63 +44,49 @@ To start a local development server, run:
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Then open `http://localhost:4200/` in your browser.
 
-## Code scaffolding
+The application automatically reloads whenever source files are modified.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Build
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+To build the project for production:
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+The compiled application will be placed in the `dist/` directory.
 
-## Running unit tests
+## Testing with Vitest
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+The project includes component tests using **Vitest**, covering component functionality, features, and UI elements.
+
+To run the tests:
 
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
+## Additional Installation Information
 
-For end-to-end (e2e) testing, run:
+The contact form uses `ng-hcaptcha` for hCaptcha integration.
 
-```bash
-ng e2e
-```
+Install the package:
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
-
-
-Information on hCaptcha install on `Angular`:
 ```bash
 npm install --save ng-hcaptcha
 ```
-confirm scripts:
+
+If prompted to approve installation scripts for dependencies, run the corresponding commands:
+
 ```bash
 npm install-scripts approve @parcel/watcher@2.6.0
 npm install-scripts approve esbuild@0.28.2
 npm install-scripts approve lmdb@3.5.9
 npm install-scripts approve msgpackr-extract@3.0.7
 ```
+
+## Project Status
+
+The project serves as a practical exploration of modern Angular features, reusable components, responsive UI, and frontend-only solutions, while keeping the application suitable for further development and extension.

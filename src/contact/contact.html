@@ -4,17 +4,16 @@
 } @else if (status() === 'success') {
   <app-contact-success (sendAnother)="onSendAnother()" />
 } @else {
-
   <div class="relative min-h-screen bg-gray-900">
-
     <div class="min-h-screen w-full flex items-start sm:items-center justify-center overflow-y-auto py-6 sm:py-0">
       <div
         class="w-full h-full sm:h-auto sm:w-1/3 mx-0 sm:mx-0 bg-white/8 backdrop-blur-md rounded-none sm:rounded-2xl p-6 shadow-lg border border-white/18 space-y-2 sm:space-y-4 lg:space-y-6">
         <div class="py-8 lg:py-16 px-4 mx-auto max-w-3xl">
           <h2 class="mb-4 text-4xl tracking-tight font-extrabold text-center text-white">Contact
             me</h2>
-          <p class="mb-8 lg:mb-16 font-light text-center text-white  sm:text-xl">Got a technical
-            issue? Want to send feedback? Please let me know.</p>
+          <p class="mb-8 lg:mb-16 font-light text-center text-white  sm:text-xl">Interested in my profile, have a
+            question, or would like to discuss a potential opportunity? Feel free to get in touch. I'd be happy to hear
+            from you!</p>
           <form [formRoot]="contactForm" class="space-y-8">
             <ng-hcaptcha
               (error)="onError()"
