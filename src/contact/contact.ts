@@ -78,10 +78,8 @@ export class Contact {
 
   onSendAnother() {
     this.status.set('idle');
-    this.contactModel.update((value) => ({
-      ...value,
-      subject: '',
-      message: '',
-    }));
+    this.captchaToken.set('');
+    this.contactModel.update((value) => ({ ...value, subject: '', message: '' }));
+    this.contactForm().reset();
   }
 }

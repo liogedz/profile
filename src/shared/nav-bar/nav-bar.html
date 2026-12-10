@@ -3,26 +3,26 @@
     <nav class="flex items-center justify-between py-3">
       <span class="text-xl font-bold">Aleksei Gedz</span>
       <ul class="flex items-center gap-5 text-sm">
-        <li><a href="/" class="hover:underline">Home</a></li>
-        @if(!isCertsPage){
-        <li><a href="/certs" class="hover:underline">Certificates</a></li>
+        <li><a routerLink="/" class="hover:underline">Home</a></li>
+        @if(!isCertsPage()){
+        <li><a routerLink="/certs" class="hover:underline">Certificates</a></li>
         }
         @if (certificate(); as cert) {
           <a [href]="cert.pdf" download>
             Download certificate
           </a>
         }
-        @if (isCvPage) {
+        @if (isCvPage()) {
           <li>
-            <a href="/gallery/new_CV.pdf"
+            <a routerLink="/gallery/new_CV.pdf"
                class="hover:underline"
                download="CV.pdf">
               Download CV
             </a>
           </li>
         }
-        @if (!isContactPage) {
-          <li><a href="/contact" class="hover:underline">Contact</a></li>
+        @if (!isContactPage()) {
+          <li><a routerLink="/contact" class="hover:underline">Contact</a></li>
         }
       </ul>
     </nav>

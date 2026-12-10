@@ -7,5 +7,4 @@ import { NavBar } from '../shared/nav-bar/nav-bar';
   styleUrl: './cv.css',
   templateUrl: './cv.html',
 })
-export class Cv {
-}
+export class Cv {}

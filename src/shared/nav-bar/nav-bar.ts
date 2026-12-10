@@ -1,29 +1,33 @@
 import { Component, computed, inject } from '@angular/core';
-import { Router } from '@angular/router';
+import { NavigationEnd, Router, RouterLink } from '@angular/router';
 import { certificates } from '../certificates';
+import { toSignal } from '@angular/core/rxjs-interop';
+import { filter, map } from 'rxjs';
 
 @Component({
-  imports: [],
+  imports: [RouterLink],
   selector: 'app-nav-bar',
   styleUrl: './nav-bar.css',
   templateUrl: './nav-bar.html',
 })
 export class NavBar {
-  router: Router = inject(Router);
-  get isCvPage(): boolean {
-    return this.router.url === '/cv';
-  }
-  get isContactPage(): boolean {
-    return this.router.url === '/contact';
-  }
-  get isCertsPage(): boolean {
-    return this.router.url === '/certs';
-  }
+  private router = inject(Router);
+
+  private url = toSignal(
+    this.router.events.pipe(
+      filter((e) => e instanceof NavigationEnd),
+      map(() => this.router.url),
+    ),
+    { initialValue: this.router.url },
+  );
+
+  isCvPage = computed(() => this.url() === '/cv');
+  isContactPage = computed(() => this.url() === '/contact');
+  isCertsPage = computed(() => this.url() === '/certs');
+
   certificate = computed(() => {
-    const id = this.router.parseUrl(this.router.url).root.children['primary']?.segments;
-
-    const certId = id?.at(-1)?.path;
-
+    const segments = this.router.parseUrl(this.url()).root.children['primary']?.segments;
+    const certId = segments?.at(-1)?.path;
     return certificates.find((cert) => cert.id === certId);
   });
 }
