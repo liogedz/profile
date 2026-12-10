@@ -53,7 +53,7 @@ describe('Carousel', () => {
     fixture.detectChanges();
 
     expect(carousel.currentIndex()).toBe(1);
-    expect(track().style.transform).toBe('translateX(300px)');
+    expect(track().style.transform).toBe('translateX(-300px)');
 
     buttons()[0].click();
     expect(carousel.currentIndex()).toBe(0);

@@ -27,6 +27,7 @@ export const sections: Section[] = [
         heading: 'From curiosity to a new direction',
         paragraphs: [
           'Then came the Rubik\'s Cube. I remember looking at it and thinking: "Why can\'t I solve this yet?" It turned out that learning a few algorithms and understanding the sequence of steps was enough to make something that initially seemed complicated surprisingly manageable.',
+          "Around that same period, I also decided to teach myself to play the guitar. Well, that particular adventure didn't quite go as planned. Once programming entered my life, the guitar was postponed for a better day. Perhaps its time will come!",
           'And then, almost as if it was just a matter of time, I came across an advertisement for kood/Jõhvi on YouTube.',
           'My reaction was quite spontaneous: "- What the heck? Yes, I\'m in!"',
           'That decision opened the door to a completely new chapter. I joined kood/Jõhvi, specializing in Java Full Stack DevOps, and started turning a long-standing interest into practical knowledge and skills.',
@@ -152,6 +153,19 @@ export const sections: Section[] = [
           {
             label: 'View on GitHub',
             url: 'https://github.com/liogedz/voice_to_text',
+          },
+        ],
+      },
+      {
+        heading: 'Personal Profile Website',
+        paragraphs: [
+          'Angular, Vitest, hCaptcha, web3forms',
+          'A personal project built to present my professional background, technical skills and development journey.',
+        ],
+        links: [
+          {
+            label: 'View on GitHub',
+            url: 'https://github.com/liogedz/profile',
           },
         ],
       },
