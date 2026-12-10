@@ -1,28 +1,50 @@
-<header class="lg:sticky lg:top-0 z-50 bg-white dark:bg-gray-900 dark:text-white">
+<header class="sticky top-0 z-50 bg-white dark:bg-gray-900 dark:text-white"
+        (keydown.escape)="menuOpen.set(false)">
   <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-    <nav class="flex items-center justify-between py-3">
-      <span class="text-xl font-bold">Aleksei Gedz</span>
-      <ul class="flex items-center gap-5 text-sm">
-        <li><a routerLink="/" class="hover:underline">Home</a></li>
-        @if(!isCertsPage()){
-        <li><a routerLink="/certs" class="hover:underline">Certificates</a></li>
+    <nav class="flex flex-wrap items-center justify-between py-3">
+      <a routerLink="/" class="text-xl font-bold" (click)="menuOpen.set(false)">
+        Aleksei Gedz
+      </a>
+
+      <button type="button"
+              class="md:hidden -mr-2 p-2"
+              aria-controls="main-menu"
+              [attr.aria-expanded]="menuOpen()"
+              [attr.aria-label]="menuOpen() ? 'Close menu' : 'Open menu'"
+              (click)="menuOpen.set(!menuOpen())">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+             stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          @if (menuOpen()) {
+            <path d="M6 6l12 12M18 6L6 18" />
+          } @else {
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          }
+        </svg>
+      </button>
+
+      <ul id="main-menu"
+          class="flex w-full flex-col pt-2 text-sm
+                 md:flex md:w-auto md:flex-row md:items-center md:gap-5 md:pt-0
+                 [&_a]:block [&_a]:py-2 md:[&_a]:py-0 [&_a:hover]:underline"
+          [class.hidden]="!menuOpen()"
+          (click)="menuOpen.set(false)">
+        <li><a routerLink="/">Home</a></li>
+
+        @if (!isCertsPage()) {
+          <li><a routerLink="/certs">Certificates</a></li>
         }
+
         @if (certificate(); as cert) {
-          <a [href]="cert.pdf" download>
-            Download certificate
-          </a>
+          <li><a [href]="cert.pdf" download>Download certificate</a></li>
         }
+
         @if (isCvPage()) {
-          <li>
-            <a routerLink="/gallery/new_CV.pdf"
-               class="hover:underline"
-               download="CV.pdf">
-              Download CV
-            </a>
-          </li>
+          <li><a href="/gallery/new_CV.pdf" target="_blank" rel="noopener">Open CV</a></li>
+          <li><a href="/gallery/new_CV.pdf" download="CV.pdf">Download CV</a></li>
         }
+
         @if (!isContactPage()) {
-          <li><a routerLink="/contact" class="hover:underline">Contact</a></li>
+          <li><a routerLink="/contact">Contact</a></li>
         }
       </ul>
     </nav>

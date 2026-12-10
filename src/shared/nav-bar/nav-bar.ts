@@ -1,4 +1,4 @@
-import { Component, computed, inject } from '@angular/core';
+import { Component, computed, inject, signal } from '@angular/core';
 import { NavigationEnd, Router, RouterLink } from '@angular/router';
 import { certificates } from '../certificates';
 import { toSignal } from '@angular/core/rxjs-interop';
@@ -24,6 +24,7 @@ export class NavBar {
   isCvPage = computed(() => this.url() === '/cv');
   isContactPage = computed(() => this.url() === '/contact');
   isCertsPage = computed(() => this.url() === '/certs');
+  readonly menuOpen = signal(false);
 
   certificate = computed(() => {
     const segments = this.router.parseUrl(this.url()).root.children['primary']?.segments;

@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { NavBar } from '../shared/nav-bar/nav-bar';
 
 @Component({
@@ -7,4 +7,6 @@ import { NavBar } from '../shared/nav-bar/nav-bar';
   styleUrl: './cv.css',
   templateUrl: './cv.html',
 })
-export class Cv {}
+export class Cv {
+  canEmbed = signal(navigator.pdfViewerEnabled ?? false);
+}
