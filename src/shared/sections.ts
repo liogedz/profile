@@ -106,6 +106,19 @@ export const sections: Section[] = [
     title: 'Projects',
     content: [
       {
+        heading: 'Personal Profile Website',
+        paragraphs: [
+          'Angular, Vitest, hCaptcha, web3forms',
+          'A personal project built to present my professional background, technical skills and development journey.',
+        ],
+        links: [
+          {
+            label: 'View on GitHub',
+            url: 'https://github.com/liogedz/profile',
+          },
+        ],
+      },
+      {
         heading: 'Developed a comprehensive REST API',
         paragraphs: [
           'Angular frontend, implementing authentication and authorization, Google and GitHub OAuth2 integration, two-factor authentication and H2 database persistence. User seeding with "JavaFaker". Pagination and sorting for Users administration and API rate limit for security purpose. Dark / light / System automated theme management.',
@@ -119,13 +132,12 @@ export const sections: Section[] = [
       },
       {
         heading: "Let's Travel – Full-stack and DevOps specialization project",
-
         paragraphs: [
           'Java, Spring Boot, Maven, Angular, Jenkins, SonarQube, Ansible, HashiCorp Vault, Elasticsearch, Neo4j, Postgres. Final specialization project originally designed for a team of 4–6 developers. Collaborated in a two-person team, taking primary responsibility for implementation and technical development. Worked with full-stack application development and an automated CI/CD pipeline,including infrastructure automation, code quality analysis and secrets management.',
         ],
         links: [
           {
-            label: 'GoogleDrive link',
+            label: 'GoogleDrive video link',
             url: 'https://drive.google.com/file/d/1V8d-a7TKA96RK1zt8nFAnSX-Cs4go_zy/view?usp=sharing',
           },
         ],
@@ -153,19 +165,6 @@ export const sections: Section[] = [
           {
             label: 'View on GitHub',
             url: 'https://github.com/liogedz/voice_to_text',
-          },
-        ],
-      },
-      {
-        heading: 'Personal Profile Website',
-        paragraphs: [
-          'Angular, Vitest, hCaptcha, web3forms',
-          'A personal project built to present my professional background, technical skills and development journey.',
-        ],
-        links: [
-          {
-            label: 'View on GitHub',
-            url: 'https://github.com/liogedz/profile',
           },
         ],
       },
