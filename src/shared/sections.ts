@@ -108,7 +108,7 @@ export const sections: Section[] = [
       {
         heading: 'Personal Profile Website',
         paragraphs: [
-          'Angular, Vitest, hCaptcha, web3forms',
+          'Angular, TypeScript, Vitest, hCaptcha, web3forms',
           'A personal project built to present my professional background, technical skills and development journey.',
         ],
         links: [
