@@ -1,6 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { provideRouter, Router, UrlTree } from '@angular/router';
-import { vi } from 'vitest';
+import { provideRouter, Router } from '@angular/router';
 import { Home } from './home';
 
 describe('Home', () => {
@@ -20,9 +19,6 @@ describe('Home', () => {
     await fixture.whenStable();
   });
 
-  const findButton = (text: string) =>
-    Array.from(el.querySelectorAll('button')).find((b) => b.textContent?.trim() === text)!;
-
   it('should create', () => {
     expect(fixture.componentInstance).toBeTruthy();
   });
@@ -36,15 +32,7 @@ describe('Home', () => {
     expect(img?.getAttribute('src')).toBe('/gallery/my_face.jpg');
   });
 
-  it.each([
-    ['Explore', '/about'],
-    ['Resume', '/cv'],
-  ])('%s button should navigate to %s', (text, url) => {
-    const spy = vi.spyOn(router, 'navigateByUrl').mockResolvedValue(true);
-
-    findButton(text).click();
-
-    expect(spy).toHaveBeenCalledOnce();
-    expect(router.serializeUrl(spy.mock.calls[0][0] as UrlTree)).toBe(url);
+  it.each(['/about', '/cv'])('should link to %s', (url) => {
+    expect(el.querySelector(`a[href="${url}"]`)).not.toBeNull();
   });
 });

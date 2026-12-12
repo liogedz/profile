@@ -48,7 +48,7 @@ describe('NavBar', () => {
     ['/certs', ['Home', 'Contact']],
     ['/cv', ['Home', 'Certificates', 'Open CV', 'Download CV', 'Contact']],
     ['/contact', ['Home', 'Certificates']],
-    [`/certs/view/${cert.id}`, ['Home', 'Certificates', 'Download certificate', 'Contact']],
+    [`/certs/view/${cert.id}`, ['Home', 'Certificates', 'Open Certificate','Download certificate', 'Contact']],
   ])('should show the right links on %s', async (url, expected) => {
     await goTo(url);
     expect(links()).toEqual(expected);

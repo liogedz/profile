@@ -68,6 +68,18 @@ To run the tests:
 ng test
 ```
 
+Single, specific to component test, no watch mode
+
+```bash
+ng test --include="**/<element>.spec.ts>" --no-watch
+```
+
+All test in current element's dir
+
+```bash
+ng test --filter="^<Component name>"
+```
+
 ## Additional Installation Information
 
 The contact form uses `ng-hcaptcha` for hCaptcha integration.

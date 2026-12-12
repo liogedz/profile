@@ -35,6 +35,7 @@
         }
 
         @if (certificate(); as cert) {
+          <li><a [href]="cert.pdf" target="_blank" rel="noopener">Open Certificate</a></li>
           <li><a [href]="cert.pdf" download>Download certificate</a></li>
         }
 

@@ -28,9 +28,4 @@ describe('CvComponent', () => {
     expect(iframe?.getAttribute('src')).toBe('/gallery/new_CV.pdf');
     expect(iframe?.getAttribute('title')).toBe('My CV');
   });
-  // it('links to the PDF file', () => {
-  //   const link = element.querySelector('a[href="/gallery/new_CV.pdf"]');
-  //
-  //   expect(link).not.toBeNull();
-  // });
 });

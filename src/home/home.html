@@ -11,18 +11,18 @@
         <p class="mb-6 text-white">I'm a software developer passionate about building robust, scalable applications with
           modern technologies and automated deployment pipelines.</p>
         <div class="flex justify-center space-x-5">
-          <button
-            [routerLink]="['/about']"
+          <a
+            routerLink="/about"
             class="flex w-full items-center justify-center gap-3 rounded-2xl cursor-pointer bg-primary-300 p-5 py-3 font-semibold text-white hover:bg-primary-200">
             Explore
-            <img class="h-6 w-6" src="/gallery/explore.svg" alt="explore">
-          </button>
-          <button
-            [routerLink]="['/cv']"
+            <img class="h-6 w-6" src="/gallery/explore.svg" alt="">
+          </a>
+          <a
+            routerLink="/cv"
             class="flex w-full items-center justify-center gap-2 rounded-2xl cursor-pointer bg-white hover:bg-gray-300 p-5 py-3 font-semibold">
             Resume
-            <img class="h-6 w-6" src="/gallery/cv.svg" alt="resume">
-          </button>
+            <img class="h-6 w-6" src="/gallery/cv.svg" alt="">
+          </a>
         </div>
       </div>
     </div>

@@ -2,11 +2,11 @@
 <div class="min-h-screen bg-gray-900">
   <div class="p-6 text-center text-gray-200">
     <p class="px-4 py-2 text-center text-sm" [class.md:hidden]="canEmbed()">
-      CV not displaying correctly? Use <strong>Open CV</strong> or
-      <strong>Download CV</strong> in the menu.
+      CV not displaying correctly? Use <strong>Open CV</strong> or <strong>Download CV</strong> in
+      the menu.
     </p>
   </div>
-@if (canEmbed()) {
-  <iframe src="/gallery/new_CV.pdf" title="My CV" class="h-[calc(100dvh-4rem)] w-full"></iframe>
-}
+  @if (canEmbed()) {
+    <iframe src="/gallery/new_CV.pdf" title="My CV" class="h-[calc(100dvh-4rem)] w-full"></iframe>
+  }
 </div>

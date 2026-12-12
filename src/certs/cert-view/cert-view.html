@@ -1,10 +1,16 @@
 <app-nav-bar />
-@if (certificate(); as cert) {
-    <iframe
-      [src]='pdfUrl()'
-      class='w-full h-[80vh]'
-      [title]='cert.title'
-    ></iframe>
-} @else {
-  <p>Certificate not found.</p>
-}
+<div class="min-h-screen bg-gray-900">
+  <div class="p-6 text-center text-gray-200">
+    <p class="px-4 py-2 text-center text-sm" [class.md:hidden]="canEmbed()">
+      Certificate not displaying correctly? Use <strong>Open CV</strong> or <strong>Download CV</strong> in
+      the menu.
+    </p>
+  </div>
+  @if (certificate(); as cert) {
+    @if (canEmbed()) {
+      <iframe [src]="pdfUrl()" class="w-full h-[80vh]" [title]="cert.title"></iframe>
+    }
+  } @else {
+    <p>Certificate not found.</p>
+  }
+</div>

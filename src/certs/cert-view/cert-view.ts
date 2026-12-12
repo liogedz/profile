@@ -1,4 +1,4 @@
-import { Component, computed, inject } from '@angular/core';
+import { Component, computed, inject, signal } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { map } from 'rxjs';
@@ -14,7 +14,6 @@ import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 })
 export class CertView {
   private route = inject(ActivatedRoute);
-
   private sanitizer = inject(DomSanitizer);
 
   pdfUrl = computed<SafeResourceUrl | null>(() => {
@@ -28,4 +27,6 @@ export class CertView {
   });
 
   certificate = computed(() => certificates.find((cert) => cert.id === this.id()));
+
+  canEmbed = signal(navigator.pdfViewerEnabled ?? false);
 }
