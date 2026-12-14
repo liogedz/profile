@@ -99,6 +99,17 @@ npm install-scripts approve lmdb@3.5.9
 npm install-scripts approve msgpackr-extract@3.0.7
 ```
 
+## Deployed on the free tier at `Vercel`
+
+Added Analytics
+
+```bash
+// main.ts
+import { inject } from '@vercel/analytics';
+
+inject();
+```
+
 ## Project Status
 
 The project serves as a practical exploration of modern Angular features, reusable components, responsive UI, and frontend-only solutions, while keeping the application suitable for further development and extension.
