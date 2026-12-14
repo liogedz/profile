@@ -3,6 +3,7 @@ import { NavigationEnd, Router, RouterLink } from '@angular/router';
 import { certificates } from '../certificates';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { filter, map } from 'rxjs';
+import { ROUTES } from '../routes';
 
 @Component({
   imports: [RouterLink],
@@ -11,6 +12,7 @@ import { filter, map } from 'rxjs';
   templateUrl: './nav-bar.html',
 })
 export class NavBar {
+  protected readonly routes=ROUTES
   private router = inject(Router);
 
   private url = toSignal(
@@ -21,9 +23,9 @@ export class NavBar {
     { initialValue: this.router.url },
   );
 
-  isCvPage = computed(() => this.url() === '/cv');
-  isContactPage = computed(() => this.url() === '/contact');
-  isCertsPage = computed(() => this.url() === '/certs');
+  isCvPage = computed(() => this.url() === '/'+this.routes.resume);
+  isContactPage = computed(() => this.url() ==='/'+this.routes.contact);
+  isCertsPage = computed(() => this.url() === '/'+this.routes.certificates);
   readonly menuOpen = signal(false);
 
   certificate = computed(() => {

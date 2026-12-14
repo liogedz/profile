@@ -2,7 +2,7 @@
         (keydown.escape)="menuOpen.set(false)">
   <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
     <nav class="flex flex-wrap items-center justify-between py-3">
-      <a routerLink="/" class="text-xl font-bold" (click)="menuOpen.set(false)">
+      <a [routerLink]="['/']" class="text-xl font-bold" (click)="menuOpen.set(false)">
         Aleksei Gedz
       </a>
 
@@ -28,10 +28,10 @@
                  [&_a]:block [&_a]:py-2 md:[&_a]:py-0 [&_a:hover]:underline"
           [class.hidden]="!menuOpen()"
           (click)="menuOpen.set(false)">
-        <li><a routerLink="/">Home</a></li>
+        <li><a [routerLink]="'/'">Home</a></li>
 
         @if (!isCertsPage()) {
-          <li><a routerLink="/certs">Certificates</a></li>
+          <li><a [routerLink]="'/'+routes.certificates">Certificates</a></li>
         }
 
         @if (certificate(); as cert) {
@@ -45,7 +45,7 @@
         }
 
         @if (!isContactPage()) {
-          <li><a routerLink="/contact">Contact</a></li>
+          <li><a [routerLink]="'/'+routes.contact">Contact</a></li>
         }
       </ul>
     </nav>

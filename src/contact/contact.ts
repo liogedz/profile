@@ -15,6 +15,7 @@ import { ContactSuccess } from './contact-success/contact-success';
   templateUrl: './contact.html',
 })
 export class Contact {
+  web3FormService: Web3FormsService = inject(Web3FormsService);
   readonly status = signal<'idle' | 'success' | 'sending' | 'error'>('idle');
   readonly errorMessage = signal('');
   captchaToken = signal('');
@@ -23,6 +24,7 @@ export class Contact {
     subject: '',
     message: '',
   });
+
   contactForm = form(
     this.contactModel,
     (fieldPath) => {
@@ -47,22 +49,15 @@ export class Contact {
       },
     },
   );
+
   hasFormErrors = computed(
     () =>
       this.contactForm.email().invalid() ||
       this.contactForm.subject().invalid() ||
       this.contactForm.message().invalid(),
   );
-  formTouched = computed(
-    () =>
-      this.contactForm.email().touched() ||
-      this.contactForm.subject().touched() ||
-      this.contactForm.message().touched(),
-  );
   isCaptchaMissing = computed(() => !this.captchaToken());
   isFormDisabled = computed(() => this.hasFormErrors() || this.isCaptchaMissing());
-
-  web3FormService: Web3FormsService = inject(Web3FormsService);
 
   onVerify(token: string) {
     this.captchaToken.set(token);
