@@ -63,8 +63,6 @@
         @for (certificate of otherCertificates(); track certificate.id) {
           <a
             [routerLink]="['/certs/view', certificate.id]"
-            target="_blank"
-            rel="noopener noreferrer"
             class="group block bg-white/8 backdrop-blur-md
                    rounded-2xl p-4 shadow-lg
                    border border-white/18
