@@ -113,3 +113,11 @@ inject();
 ## Project Status
 
 The project serves as a practical exploration of modern Angular features, reusable components, responsive UI, and frontend-only solutions, while keeping the application suitable for further development and extension.
+
+## ng analytics
+
+currently enabled analytics for `Angular`
+to disable:
+```bash
+ng analytics disable
+```
